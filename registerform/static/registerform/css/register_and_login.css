@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #1e1c24;
+    background-image: linear-gradient(rgba(30, 28, 36, 0.72), rgba(30, 28, 36, 0.72)),
+    url("../image/world-map-7994442_1280.png");
+    background-size: contain;       /* вмещает изображение целиком без растягивания */
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin: 0 0 16px;
+    color: #f3e8ff; /* светлый сиренево-белый заголовок */
+}
+
+form {
+    width: 100%;
+    max-width: 440px;       /* немного растянутая ширина формы */
+    min-height: 250px;      /* больше размер по вертикали */
+    padding: 26px 32px;     /* просторные отступы внутри рамки */
+    background-color: #2a2634; /* тёмно-серый фон внутри рамки */
+    border: 1.5px solid #8b5cf6; /* насыщенная фиолетовая рамка */
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(9, 7, 15, 0.55);
+    text-align: center;
+}
+
+form label {
+    display: inline-block;
+    width: 95px;
+    text-align: left;
+    font-size: 16px;
+    color: #d4cce3; /* мягкий серо-сиреневый цвет подписей */
+}
+
+form input {
+    font-family: 'Segoe UI';
+    width: 200px;
+    padding: 9px 12px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #f8fafc;
+    background-color: #17151c; /* глубокий чёрно-серый фон поля ввода */
+    border: 1px solid #524966;
+    border-radius: 4px;
+}
+
+form button {
+    width: 100%;
+    max-width: 320px;
+    padding: 11px 16px;
+    margin-top: 4px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #7c3aed; /* основной фиолетовый акцент кнопки */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #6d28d9; /* более глубокий фиолетовый при наведении */
+}
+
+form a {
+    display: inline-block;
+    font-size: 14px;
+    color: #a78bfa; /* светло-фиолетовая ссылка */
+    text-decoration: none;
+}
+
+form a:hover {
+    color: #c4b5fd;
+    text-decoration: underline;
+}

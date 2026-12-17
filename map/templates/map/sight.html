@@ -1,0 +1,6 @@
+{% for i in sight %}
+    {% if i.city_id == cities.pk %}
+        <h1>{{i}}</h1>
+            <p>{{i.description}}</p>
+    {% endif %}
+{% endfor %}

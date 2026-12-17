@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИОД</title>
+    <link rel="stylesheet" href="{% static 'registerform/css/register_and_login.css' %}">
+</head>
+<body>
+    <h1>{% block register %}{% endblock %}</h1>
+    <form action="" method="post">
+        {% csrf_token %}
+        <div>
+            <label for="name">Nickname</label>
+            <input id="name" type="text" name="username">
+        </div>
+        <div>
+            <label for="pass">Password</label>
+            <input id="pass" type="password" name="password">
+        </div>
+        <button type="submit" >{% block rigister_or_enter %}{% endblock %}</button>
+        <div>
+            <a href={% if request.path == '/form/login/' %}{% url 'register' %}{% else %}{% url 'login' %}{% endif %}>{% block have_account %}{% endblock %}</a>
+        </div>
+    </form>
+</body>
+</html>

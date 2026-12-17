@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карта</title>
+    <link rel="stylesheet" href="{% static 'map/css/map.css' %}">
+</head>
+<body>
+    <div class="container">
+    {% for continent in cont %}
+        <section class="continent-card">
+            <h1 class="continent-title">{{ continent }}</h1>
+            <ul class="cities-list">
+                {% for city in cit %}
+                    {% if city.country_id == continent.pk %}
+                    <li class="city-item">
+                        <a href="{% url 'sight' city.id %}" class="city-link">
+                            {{ city }}
+                        </a>
+                    </li>
+                    {% endif %}
+                {% endfor %}
+            </ul>
+        </section>
+    {% endfor %}
+</div>
+</body>
+</html>
+
